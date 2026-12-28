@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+_pycache_/
+*.pyc
+
+# Environment variables and secrets
+.env
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
